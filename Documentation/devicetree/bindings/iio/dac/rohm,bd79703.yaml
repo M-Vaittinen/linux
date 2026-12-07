@@ -60,6 +60,9 @@ if:
 then:
   required:
     - vfs-supply
+else:
+  properties:
+    vfs-supply: false
 
 allOf:
   - $ref: /schemas/spi/spi-peripheral-props.yaml#
