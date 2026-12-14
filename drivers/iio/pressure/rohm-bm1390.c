@@ -217,7 +217,7 @@ static int bm1390_read_temp(struct bm1390_data *data, int *temp)
 	if (ret)
 		return ret;
 
-	*temp = be16_to_cpu(temp_raw);
+	*temp = sign_extend32(be16_to_cpu(temp_raw), 15);
 
 	return 0;
 }
