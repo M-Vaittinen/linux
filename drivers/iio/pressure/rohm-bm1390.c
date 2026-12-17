@@ -312,7 +312,7 @@ static int bm1390_read_raw(struct iio_dev *idev,
 			 * This means kPa is 1/20480 times the register value,
 			 */
 			*val = 1;
-			*val2 = 2048;
+			*val2 = 20480;
 
 			return IIO_VAL_FRACTIONAL;
 		}
